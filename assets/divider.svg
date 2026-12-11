@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="900" y2="20">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#f472b6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="midfade" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="900" y2="20">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </linearGradient>
+
+    <style>
+      .halo { animation: breathe 4.5s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% {opacity:.35} 50% {opacity:1} }
+      .core { animation: breathe 4.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .halo, .core { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- 主渐变线：用 rect 而非 line，避免零高度 bbox 导致渐变失效 -->
+  <rect x="40" y="19" width="820" height="2" rx="1" fill="url(#line)"/>
+
+  <!-- 两端细点 -->
+  <circle cx="150" cy="20" r="2.4" fill="#22d3ee" opacity="0.9"/>
+  <circle cx="750" cy="20" r="2.4" fill="#f472b6" opacity="0.9"/>
+
+  <!-- 中心光点 -->
+  <g class="halo">
+    <circle cx="450" cy="20" r="10" fill="#a5b4fc" opacity="0.16"/>
+    <circle cx="450" cy="20" r="4"  fill="#a5b4fc" opacity="0.95"/>
+    <circle cx="450" cy="20" r="1.6" fill="#ffffff" opacity="0.85"/>
+  </g>
+</svg>
