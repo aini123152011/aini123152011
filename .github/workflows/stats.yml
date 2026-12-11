@@ -1,0 +1,58 @@
+# 自动刷新主页数据卡（自绘 SVG，不依赖第三方服务）
+#
+# 每天 UTC 01:00 重新拉取 GitHub 数据 → 生成 assets/*.svg → 提交回 main 分支
+# 这样即使 github-readme-stats 等公共服务挂了，主页依然正常显示
+
+name: Update Stats Cards
+
+on:
+  schedule:
+    - cron: "0 1 * * *"      # 每天 UTC 01:00（北京时间 09:00）
+  workflow_dispatch: {}      # 支持手动触发
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/gen_cards.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate SVG cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+          OUT_DIR: assets
+          PYTHONIOENCODING: utf-8
+        run: python scripts/gen_cards.py
+
+      - name: Commit changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if git diff --staged --quiet; then
+            echo "没有变化，跳过提交"
+          else
+            git commit -m "chore(stats): refresh cards [skip ci]"
+            git push
+            echo "✓ 已提交更新"
+          fi
