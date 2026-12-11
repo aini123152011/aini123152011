@@ -82,12 +82,10 @@ domains:   [ 验证码对抗, 协议分析, 浏览器自动化, 微服务 ]
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=aini123152011&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=818CF8&text_color=C9D1D9&rank_icon=github&include_all_commits=true&count_private=true" alt="stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aini123152011&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8&count_private=true" alt="top langs" />
+<img src="./assets/stats.svg"  width="470" alt="stats" />
+<img src="./assets/langs.svg"  width="470" alt="top langs" />
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aini123152011&hide_border=true&background=0D1117&stroke=818CF8&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=64748B" alt="streak" />
+<img src="./assets/streak.svg" width="470" alt="streak" />
 
 </div>
 
@@ -96,7 +94,7 @@ domains:   [ 验证码对抗, 协议分析, 浏览器自动化, 微服务 ]
 ## 活跃度
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aini123152011&bg_color=0D1117&color=22D3EE&line=818CF8&point=F472B6&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" width="100%" />
+  <img src="./assets/activity.svg" alt="activity graph" width="100%" />
 </div>
 
 ## 贡献贪吃蛇
