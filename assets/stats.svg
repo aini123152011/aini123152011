@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="190" viewBox="0 0 470 190" role="img" aria-label="GitHub Stats">
+  <defs>
+    <style>
+      .t  { font-family: 'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif; fill: #c9d1d9; }
+      .m  { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; fill: #c9d1d9; }
+      .lb { font-size: 11px; fill: #64748b; letter-spacing: 0.6px; }
+      .vl { font-size: 14px; font-weight: 600; fill: #c9d1d9; }
+      .hd { font-size: 13px; font-weight: 700; fill: #22d3ee; letter-spacing: 1.2px; }
+    </style>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="469" height="189" rx="12" fill="#0d1117" stroke="#21262d"/>
+  <rect x="14" y="0" width="132" height="2" rx="1" fill="url(#ac)"/>
+  <text class="hd" x="20" y="32">GitHub Stats</text>
+  <text x="30" y="62" font-size="15" fill="#f472b6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">★</text>
+  <text class="t vl" x="52" y="62" fill="#c9d1d9">30</text>
+  <text class="t lb" x="52" y="76">Total Stars</text>
+  <text x="250" y="62" font-size="15" fill="#818cf8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">⑂</text>
+  <text class="t vl" x="272" y="62" fill="#c9d1d9">14</text>
+  <text class="t lb" x="272" y="76">Forks</text>
+  <text x="30" y="104" font-size="15" fill="#22d3ee" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">◉</text>
+  <text class="t vl" x="52" y="104" fill="#c9d1d9">225</text>
+  <text class="t lb" x="52" y="118">Commits (1y)</text>
+  <text x="250" y="104" font-size="15" fill="#34d399" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">⇅</text>
+  <text class="t vl" x="272" y="104" fill="#c9d1d9">1</text>
+  <text class="t lb" x="272" y="118">Pull Requests</text>
+  <text x="30" y="146" font-size="15" fill="#22d3ee" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">◎</text>
+  <text class="t vl" x="52" y="146" fill="#c9d1d9">3</text>
+  <text class="t lb" x="52" y="160">Issues</text>
+  <text x="250" y="146" font-size="15" fill="#f472b6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">♡</text>
+  <text class="t vl" x="272" y="146" fill="#c9d1d9">1</text>
+  <text class="t lb" x="272" y="160">Followers</text>
+  <g transform="translate(378, 52)">
+    <rect x="0" y="0" width="66" height="66" rx="10" fill="none" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="33" y="26" text-anchor="middle" class="t lb">RANK</text>
+    <text x="33" y="52" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="22" font-weight="700" fill="#34d399">B+</text>
+  </g>
+</svg>
