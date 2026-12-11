@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="190" viewBox="0 0 470 190" role="img" aria-label="Most Used Languages">
+  <defs>
+    <style>
+      .t  { font-family: 'Segoe UI','PingFang SC','Microsoft YaHei',system-ui,sans-serif; fill: #c9d1d9; }
+      .m  { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,monospace; fill: #c9d1d9; }
+      .lb { font-size: 11px; fill: #64748b; letter-spacing: 0.6px; }
+      .vl { font-size: 14px; font-weight: 600; fill: #c9d1d9; }
+      .hd { font-size: 13px; font-weight: 700; fill: #22d3ee; letter-spacing: 1.2px; }
+    </style>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="469" height="189" rx="12" fill="#0d1117" stroke="#21262d"/>
+  <rect x="14" y="0" width="132" height="2" rx="1" fill="url(#ac)"/>
+  <text class="hd" x="20" y="32">Most Used Languages</text>
+  <rect x="20.00" y="48" width="206.11" height="9" rx="4.5" fill="#22d3ee"/>
+  <rect x="227.61" y="48" width="101.44" height="9" rx="4.5" fill="#818cf8"/>
+  <rect x="330.55" y="48" width="43.54" height="9" rx="4.5" fill="#f472b6"/>
+  <rect x="375.59" y="48" width="36.60" height="9" rx="4.5" fill="#34d399"/>
+  <rect x="413.69" y="48" width="17.65" height="9" rx="4.5" fill="#fbbf24"/>
+  <rect x="432.84" y="48" width="3.42" height="9" rx="4.5" fill="#60a5fa"/>
+  <rect x="437.76" y="48" width="2.50" height="9" rx="4.5" fill="#a78bfa"/>
+  <circle cx="24" cy="88" r="5" fill="#22d3ee"/>
+  <text class="t vl" x="38" y="92" font-size="12.5">Java</text>
+  <text class="m" x="204" y="92" font-size="11.5" fill="#64748b" text-anchor="end">48.3%</text>
+  <circle cx="244" cy="88" r="5" fill="#818cf8"/>
+  <text class="t vl" x="258" y="92" font-size="12.5">Vue</text>
+  <text class="m" x="424" y="92" font-size="11.5" fill="#64748b" text-anchor="end">23.9%</text>
+  <circle cx="24" cy="114" r="5" fill="#f472b6"/>
+  <text class="t vl" x="38" y="118" font-size="12.5">TypeScript</text>
+  <text class="m" x="204" y="118" font-size="11.5" fill="#64748b" text-anchor="end">10.5%</text>
+  <circle cx="244" cy="114" r="5" fill="#34d399"/>
+  <text class="t vl" x="258" y="118" font-size="12.5">Python</text>
+  <text class="m" x="424" y="118" font-size="11.5" fill="#64748b" text-anchor="end">8.9%</text>
+  <circle cx="24" cy="140" r="5" fill="#fbbf24"/>
+  <text class="t vl" x="38" y="144" font-size="12.5">PLpgSQL</text>
+  <text class="m" x="204" y="144" font-size="11.5" fill="#64748b" text-anchor="end">4.5%</text>
+  <circle cx="244" cy="140" r="5" fill="#60a5fa"/>
+  <text class="t vl" x="258" y="144" font-size="12.5">JavaScript</text>
+  <text class="m" x="424" y="144" font-size="11.5" fill="#64748b" text-anchor="end">1.1%</text>
+  <circle cx="24" cy="166" r="5" fill="#a78bfa"/>
+  <text class="t vl" x="38" y="170" font-size="12.5">TSQL</text>
+  <text class="m" x="204" y="170" font-size="11.5" fill="#64748b" text-anchor="end">0.9%</text>
+</svg>
