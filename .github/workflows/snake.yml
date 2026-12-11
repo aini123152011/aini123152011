@@ -1,6 +1,6 @@
-// GitHub Actions：每天自动生成贡献贪吃蛇
-// 依赖：Platane/snk 官方 action
-// 输出分支：output，文件：github-contribution-grid-snake{-dark,}.svg
+# GitHub Actions：每天自动生成贡献贪吃蛇
+# 依赖：Platane/snk 官方 action
+# 输出分支：output，文件：github-contribution-grid-snake{-dark,}.svg
 
 name: Generate Snake
 
