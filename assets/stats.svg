@@ -21,7 +21,7 @@
   <rect x="14" y="0" width="132" height="2" rx="1" fill="url(#ac)"/>
   <text class="hd" x="20" y="32">GitHub Stats</text>
   <text x="30" y="62" font-size="15" fill="#f472b6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">★</text>
-  <text class="t vl" x="52" y="62" fill="#c9d1d9">30</text>
+  <text class="t vl" x="52" y="62" fill="#c9d1d9">32</text>
   <text class="t lb" x="52" y="76">Total Stars</text>
   <text x="250" y="62" font-size="15" fill="#818cf8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">⑂</text>
   <text class="t vl" x="272" y="62" fill="#c9d1d9">14</text>
